@@ -3,6 +3,13 @@
 
 This file is the stable entry point for AI-assisted work in this workspace. Markdown context is authoritative.
 
+## User-directed changes
+
+The user's current explicit request sets the scope for this coding task. Follow
+the routes below to learn existing behavior, not to decide whether a requested
+change is allowed. Valuator's MVP, current architecture, and documented exclusions
+are defaults, not permanent limits. See the change policy in `.ai/workspace.md`.
+
 ## First time in this workspace
 
 This workspace uses routed Markdown context. Do not read every context file.

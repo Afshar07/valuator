@@ -5,7 +5,10 @@
 
 Primary project in this workspace.
 
-## Durable guardrails
+## Current design defaults
+
+These describe the existing product direction, not limits on a future request.
+Follow the user-directed change policy in `.ai/workspace.md`.
 
 - Build a desktop project-operations assistant for an overloaded VC/finance professional, not a coding interface or a broad project-management suite. Reduce cognitive load rather than adding administrative complexity.
 - Validate: Define project → Add documents and information → Track tasks and deadlines → Agent understands → Identifies work, risks, and gaps → Performs delegated analysis or preparation → User reviews → Project state and tasks are updated.
