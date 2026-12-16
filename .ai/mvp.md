@@ -34,7 +34,10 @@ The chosen MVP stack is **C#/.NET, Avalonia UI, SQLite, and OpenCode behind `IAg
 - Sensitive finance documents require explicit decisions about runtime access, provider transmission, credentials, and retention before implementation at those boundaries.
 - Internal follow-up tracking and preparation do not include automatic external communication.
 
-## Explicit exclusions
+## Original MVP exclusions
+
+These were deliberately left out of the initial MVP. They can be implemented when
+requested, following the user-directed change policy in `.ai/workspace.md`.
 
 - Email integration.
 - External calendar integration, except the opt-in, read-only Google Calendar overlay (display only; see `.ai/architecture.md`). No writing to any external calendar, no two-way sync, no other providers.
